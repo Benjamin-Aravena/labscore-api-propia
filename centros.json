@@ -1,0 +1,17 @@
+    [
+      {
+        "id": 1,
+        "nombre": "Mi Centro Médico 1",
+        "direccion": "Calle Falsa 123",
+        "rating": 4.8,
+        "logo": "https://url.com/logo1.png"
+      },
+      {
+        "id": 2,
+        "nombre": "Mi Laboratorio 2",
+        "direccion": "Avenida Siempre Viva 742",
+        "rating": 4.9,
+        "logo": "https://url.com/logo2.png"
+      }
+    ]
+    
